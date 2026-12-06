@@ -349,7 +349,7 @@ project is about.
 
 
 - **Frontend** — https://supplier-quality-agent.vercel.app
-- **Backend** — https://supplier-quality-agent.onrender.com (Render, Singapore)
+- **Backend** — https://supplier-quality-agent-us.onrender.com (Render, Singapore)
 - **Database** — Neon Postgres 18 (AWS Singapore), pooled endpoint
 
 ### Chroma was replaced with pgvector
