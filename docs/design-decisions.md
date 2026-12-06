@@ -349,7 +349,7 @@ project is about.
 
 
 - **Frontend** — https://supplier-quality-agent.vercel.app
-- **Backend** — https://supplier-quality-agent-us.onrender.com (Render, Singapore)
+- **Backend** — https://supplier-quality-agent-us.onrender.com (Render, Oregon)
 - **Database** — Neon Postgres 18 (AWS Singapore), pooled endpoint
 
 ### Chroma was replaced with pgvector
@@ -394,3 +394,10 @@ Worth noting because nothing was silent: the process died at startup with the
 reason named. Had psycopg2 happened to be installed, it would have connected
 and worked, and the deployed service would have been running a different
 driver from local development without anyone knowing.
+
+### The backend moved to Oregon
+
+On 6 Dec 2026 the backend moved from Singapore to a new Render service in
+Oregon, because Gemini refuses calls from Render's Singapore region. The
+database stays in Singapore, so each database round trip crosses the
+Pacific.

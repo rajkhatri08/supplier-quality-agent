@@ -3,9 +3,9 @@
 # a service nobody else can rebuild.
 services:
   - type: web
-    name: supplier-quality-agent
+    name: supplier-quality-agent-us
     runtime: python
-    region: singapore          # matches Neon, or every query crosses a region
+    region: oregon             # Gemini refuses Singapore; Neon is still there
     plan: free
     rootDir: backend
     buildCommand: pip install -r requirements.txt
